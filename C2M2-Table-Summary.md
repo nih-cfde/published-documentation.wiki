@@ -35,7 +35,7 @@ Table (click for detailed information)|Construction|Can be empty?|Notes
 [collection_taxonomy.tsv](./TableInfo:-collection_taxonomy.tsv)|Prepared by submitter|Y|Each row in this table is equivalent to the statement "the contents of collection X directly relate to the study of taxonomy Y", for one particular (collection X, taxonomy Y) pair
 [compound.tsv](./TableInfo:-compound.tsv)|Built by script|Y|CV term table
 [data_type.tsv](./TableInfo:-data_type.tsv)|Built by script|Y|CV term table
-[dcc.tsv (formerly `primary_dcc_contact.tsv`](./TableInfo:-dcc.tsv)|Prepared by submitter|N|This table will have exactly one row
+[dcc.tsv (formerly `primary_dcc_contact.tsv`)](./TableInfo:-dcc.tsv)|Prepared by submitter|N|This table will have exactly one row
 [disease.tsv](./TableInfo:-disease.tsv)|Built by script|Y|CV term table
 [file.tsv](./TableInfo:-file.tsv)|Prepared by submitter|Y|This table will have one row for each file
 [file_describes_biosample.tsv](./TableInfo:-file_describes_biosample.tsv)|Prepared by submitter|Y|This table will have one row for each association of a biosample with a describing file
