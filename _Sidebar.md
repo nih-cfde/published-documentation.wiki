@@ -56,6 +56,7 @@
     - [project_in_project.tsv](./TableInfo:-project_in_project.tsv)
     - [protein.tsv](./TableInfo:-protein.tsv)
     - [protein_gene.tsv](./TableInfo:-protein_gene.tsv)
+    - [sample_prep_method.tsv](./TableInfo:-sample_prep_method.tsv)
     - [subject.tsv](./TableInfo:-subject.tsv)
     - [subject_disease.tsv](./TableInfo:-subject_disease.tsv)
     - [subject_in_collection.tsv](./TableInfo:-subject_in_collection.tsv)
