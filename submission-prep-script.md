@@ -31,7 +31,7 @@ The following pre-submission validation checks are currently performed:
 
 0. First build your `dcc.tsv`, `id_namespace.tsv`, `project.tsv`, `project_in_project.tsv`, `file.tsv`, `file_describes_biosample.tsv`, `file_describes_collection.tsv`, `file_describes_subject.tsv`, `file_in_collection.tsv`, `biosample.tsv`, `biosample_disease.tsv`, `biosample_from_subject.tsv`, `biosample_gene.tsv`, `biosample_in_collection.tsv`, `biosample_substance.tsv`, `subject.tsv`, `subject_disease.tsv`, `subject_in_collection.tsv`, `subject_phenotype.tsv`, `subject_race.tsv`, `subject_role_taxonomy.tsv`, `subject_substance.tsv`, `collection.tsv`, `collection_anatomy.tsv`, `collection_biofluid.tsv`, `collection_compound.tsv`, `collection_defined_by_project.tsv`, `collection_disease.tsv`, `collection_gene.tsv`, `collection_in_collection.tsv`, `collection_phenotype.tsv`, `collection_protein.tsv`, `collection_substance.tsv` and `collection_taxonomy.tsv` tables. (Some of these can be left empty (as header-only TSVs) if desired: see the [C2M2 table wiki](https://github.com/nih-cfde/published-documentation/wiki/C2M2-Table-Summary) for requirements. A [zipped-folder containing empty core (and core-associated) tables](https://osf.io/h9ztb) can be downloaded from OSF.)
 
-1. [Download the script [Last updated 27 Nov 2024]](https://osf.io/7qdz4) at OSF 
+1. [Download the script [Last updated 25 Feb 2025]](https://osf.io/7qdz4) at OSF 
 
 2. [Download the CV reference files [Last updated 27 Nov 2024]](https://osf.io/bq6k9/files/) at OSF (select external_CV_reference_files and then 'Download as zip'.) 
 
