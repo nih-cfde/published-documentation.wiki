@@ -20,6 +20,7 @@ Table (click for detailed information)|Construction|Can be empty?|Notes
 [biosample_from_subject.tsv](./TableInfo:-biosample_from_subject.tsv)|Prepared by submitter|Y|This table will have one row for each attribution of a biosample to a subject
 [biosample_gene.tsv](./TableInfo:-biosample_gene.tsv)|Prepared by submitter|Y|For each biosample with a small group of associated genes (e.g. knockdown targets), this table will have one row for each association of a gene with a biosample
 [biosample_in_collection.tsv](./TableInfo:-biosample_in_collection.tsv)|Prepared by submitter|Y|This table will have one row for each assignment of a biosample as a member of a collection
+[biosample_ptm.tsv](./TableInfo:-biosample_ptm.tsv)|Prepared by submitter|Y|For each biosample with a small group of associated PTMs, this table will have one row for each association of a PTM with a biosample
 [biosample_substance.tsv](./TableInfo:-biosample_substance.tsv)|Prepared by submitter|Y|For biosamples with substance metadata, this table will have one row for each association of a substance with a biosample
 [collection.tsv](./TableInfo:-collection.tsv)|Prepared by submitter|Y|This table will have one row for each collection
 [collection_anatomy.tsv](./TableInfo:-collection_anatomy.tsv)|Prepared by submitter|Y|Each row in this table is equivalent to the statement "the contents of collection X directly relate to the study of anatomy Y", for one particular (collection X, anatomy Y) pair
@@ -31,6 +32,7 @@ Table (click for detailed information)|Construction|Can be empty?|Notes
 [collection_in_collection.tsv](./TableInfo:-collection_in_collection.tsv)|Prepared by submitter|Y|This table will have one row for each parent->child (collection->subcollection) relationship
 [collection_phenotype.tsv](./TableInfo:-collection_phenotype.tsv)|Prepared by submitter|Y|Each row in this table is equivalent to the statement "the contents of collection X directly relate to the study of phenotype Y", for one particular (collection X, phenotype Y) pair
 [collection_protein.tsv](./TableInfo:-collection_protein.tsv)|Prepared by submitter|Y|Each row in this table is equivalent to the statement "the contents of collection X directly relate to the study of protein Y", for one particular (collection X, protein Y) pair
+[collection_ptm.tsv](./TableInfo:-collection_ptm.tsv)|Prepared by submitter|Y|Each row in this table is equivalent to the statement "the contents of collection X directly relate to the study of PTM Y", for one particular (collection X, PTM Y) pair
 [collection_substance.tsv](./TableInfo:-collection_substance.tsv)|Prepared by submitter|Y|Each row in this table is equivalent to the statement "the contents of collection X directly relate to the study of substance Y", for one particular (collection X, substance Y) pair
 [collection_taxonomy.tsv](./TableInfo:-collection_taxonomy.tsv)|Prepared by submitter|Y|Each row in this table is equivalent to the statement "the contents of collection X directly relate to the study of taxonomy Y", for one particular (collection X, taxonomy Y) pair
 [compound.tsv](./TableInfo:-compound.tsv)|Built by script|Y|CV term table
