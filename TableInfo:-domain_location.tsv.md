@@ -1,4 +1,4 @@
-The `domain_location.tsv` table will have as many rows as the number of unique domain_location terms appearing in the `domain_location.tsv` column of [ptm.tsv](./TableInfo:-ptm.tsv).
+The `domain_location.tsv` table will have as many rows as the number of unique domain_location terms appearing in the `domain_location` column of [ptm.tsv](./TableInfo:-ptm.tsv).
 
 
 Field | Field Description | Required? | Field Value Type | Extra Info 
