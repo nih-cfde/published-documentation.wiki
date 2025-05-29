@@ -1,4 +1,4 @@
-The `ptm_subtype.tsv` table will have as many rows as the number of unique ptm_subtype terms appearing in the `ptm_subtype` column of [ptm.tsv](./TableInfo:-ptm.tsv).
+The `ptm_subtype.tsv` table will have as many rows as the number of unique ptm_subtype terms appearing in the `ptm_subtype` column of [ptm.tsv](./TableInfo:-ptm.tsv). This table can be empty (header-row only).
 
 
 Field | Field Description | Required? | Field Value Type | Extra Info 
