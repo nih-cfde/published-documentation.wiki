@@ -39,6 +39,7 @@ Table (click for detailed information)|Construction|Can be empty?|Notes
 [data_type.tsv](./TableInfo:-data_type.tsv)|Built by script|Y|CV term table
 [dcc.tsv (formerly `primary_dcc_contact.tsv`)](./TableInfo:-dcc.tsv)|Prepared by submitter|N|This table will have exactly one row
 [disease.tsv](./TableInfo:-disease.tsv)|Built by script|Y|CV term table
+[domain_location.tsv](./TableInfo:-domain_location.tsv)|Prepared by submitter|Y|This table will have one row for each unique domain_location term in the ptm table
 [file.tsv](./TableInfo:-file.tsv)|Prepared by submitter|Y|This table will have one row for each file
 [file_describes_biosample.tsv](./TableInfo:-file_describes_biosample.tsv)|Prepared by submitter|Y|This table will have one row for each association of a biosample with a describing file
 [file_describes_collection.tsv](./TableInfo:-file_describes_collection.tsv)|Prepared by submitter|Y|This table will have one row for each association of a collection with a describing file
@@ -55,6 +56,9 @@ Table (click for detailed information)|Construction|Can be empty?|Notes
 [project_in_project.tsv](./TableInfo:-project_in_project.tsv)|Prepared by submitter|Y<sup>*</sup>| This table will have one row for each parent->child (project->subproject) relationship. <br/> --- <br/> <sup>*</sup>If you have more than one project in your [project.tsv](./TableInfo:-project.tsv) table, then you _must_ populate this table with all of your program's top-level projects, listed as children of your program's root project.
 [protein.tsv](./TableInfo:-protein.tsv)|Built by script|Y|CV term table
 [protein_gene.tsv](./TableInfo:-protein_gene.tsv)|Built by script|Y|Each row in this table is equivalent to the statement "protein X is known to be associated with gene Y", for one particular (protein X, gene Y) pair; contents are autoloaded from HPO by the submission prep script, which will add relevant rows for every protein term and every gene term used in submitter-prepared tables
+[ptm.tsv](./TableInfo:-ptm.tsv)|Prepared by submitter|Y|This table will have one row for each PTM
+[ptm_type.tsv](./TableInfo:-ptm_type.tsv)|Prepared by submitter|Y|This table will have one row for each unique ptm_type term in the ptm table
+[ptm_subtype.tsv](./TableInfo:-ptm_subtype.tsv)|Prepared by submitter|Y|This table will have one row for each unique ptm_subtype term in the ptm table
 [sample_prep_method.tsv](./TableInfo:-sample_prep_method.tsv)|Built by script|Y|CV term table
 [subject.tsv](./TableInfo:-subject.tsv)|Prepared by submitter|Y|This table will have one row for each subject
 [subject_disease.tsv](./TableInfo:-subject_disease.tsv)|Prepared by submitter|Y|For subjects with disease metadata, this table will have one row for each disease associated with each subject, along with a field distinguishing "disease detected" from "disease specifically ruled out"
