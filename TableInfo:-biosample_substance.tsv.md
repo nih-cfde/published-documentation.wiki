@@ -14,4 +14,4 @@ Field | Field Description | Required? | Field Value Type | Extra Info
 ------|-------------------|:-----------:|:-------------:|------------
 **biosample_id_namespace** | Identifier namespace for this biosample  | Required | string | This will be the value of `id_namespace` in the row in [biosample.tsv](./TableInfo:-biosample.tsv) corresponding to the biosample referenced in this row. If your program has not registered multiple CFDE identifier namespaces, this will be exactly the same value for all rows.
 **biosample_local_id** | The ID of this biosample | Required | string | This will be the value of `local_id` in the row in [biosample.tsv](./TableInfo:-biosample.tsv) corresponding to the biosample referenced in this row.
-**substance** | A PubChem substance ID (SID) describing this substance | Required | string | This must be a valid PubChem ID <br/> Example: `5381226`
+**substance** | A PubChem substance ID (SID) describing this substance | Required | string | This must be a valid PubChem SID <br/> Example: `313368993`
