@@ -1,11 +1,13 @@
  Crosscut Metadata Model (C2M2) Common Vocabulary (CV) Tables
 
-- All table files listed in this summary must be bundled together, along with the [C2M2 datapackage JSON Schema file](https://osf.io/3sra4/), to create a valid C2M2 datapackage for submission to CFDE
+**These files can be assembled mostly automatically, please see the [Submission Guide](https://info.cfde.cloud/documentation/C2M2#submission-guide) for instructions on assembling these files.**
+
+- All table files listed in this summary will be bundled together, along with the [C2M2 datapackage JSON Schema file](https://osf.io/3sra4/) which defines them, to create a valid C2M2 datapackage for submission to CFDE
 - TSV files for any empty (unused) tables must still be submitted, with only the (tab-separated) column-header row filled in
 - Table (TSV) filenames must exactly match those listed in the JSON Schema file (and in these docs)
 - Table column headers must exactly match those listed in the JSON Schema file (and in these docs)
 - Table columns must appear in the order given in the JSON Schema file (and in these docs)
-- Tables marked "CV term table" must be built using the CFDE submission prep script ([wiki](./submission-prep-script); [code](https://osf.io/bq6k9/))
+- Tables marked "CV term table" will be built automatically with the CFDE tools ([wiki](./submission-prep-script))
 - Table (TSV) files must not contain any empty rows or extra lines
 - Every TSV file must end with the final row of table data, terminated by a newline
 
