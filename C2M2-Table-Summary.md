@@ -22,6 +22,7 @@ Table (click for detailed information)|Construction|Can be empty?|Notes
 [biosample_from_subject.tsv](./TableInfo:-biosample_from_subject.tsv)|Prepared by submitter|Y|This table will have one row for each attribution of a biosample to a subject
 [biosample_gene.tsv](./TableInfo:-biosample_gene.tsv)|Prepared by submitter|Y|For each biosample with a small group of associated genes (e.g. knockdown targets), this table will have one row for each association of a gene with a biosample
 [biosample_in_collection.tsv](./TableInfo:-biosample_in_collection.tsv)|Prepared by submitter|Y|This table will have one row for each assignment of a biosample as a member of a collection
+[biosample_protein.tsv](./TableInfo:-biosample_protein.tsv)|Prepared by submitter|Y|For each biosample with a small group of associated proteins, this table will have one row for each association of a protein with a biosample
 [biosample_ptm.tsv](./TableInfo:-biosample_ptm.tsv)|Prepared by submitter|Y|For each biosample with a small group of associated PTMs, this table will have one row for each association of a PTM with a biosample
 [biosample_substance.tsv](./TableInfo:-biosample_substance.tsv)|Prepared by submitter|Y|For biosamples with substance metadata, this table will have one row for each association of a substance with a biosample
 [collection.tsv](./TableInfo:-collection.tsv)|Prepared by submitter|Y|This table will have one row for each collection
