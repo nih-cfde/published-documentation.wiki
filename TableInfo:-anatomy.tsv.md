@@ -5,7 +5,7 @@ The anatomy.tsv table will have as many rows as the number of unique UBERON term
 
 Field | Field Description | Required? | Field Value Type | Extra Info 
 ------|-------------------|:-----------:|:-------------:|------------
-**id** | A valid UBERON term | Required |  string | [UBERON lookup service](https://www.ebi.ac.uk/ols/ontologies/uberon) <br/> Example: `UBERON:0006956`
-**name** | A short, human-readable, machine-read-friendly label for this UBERON term| Required | string
-**description** | A human-readable description of this UBERON term |  Optional | string
-**synonyms** | A list of synonyms for this term as identified by the UBERON metadata | Optional | JSON array of strings | provide empty JSON array `[]` if value is null 
+**id** | A valid UBERON, CL or CLO term | Required |  string | [UBERON lookup service](https://www.ebi.ac.uk/ols/ontologies/uberon) <br/> Example: `UBERON:0006956`; [CL lookup service](https://www.ebi.ac.uk/ols/ontologies/cl) <br/> Example: `CL:2000055`; [CLO lookup service](https://www.ebi.ac.uk/ols/ontologies/clo) <br/> Example: `CLO:0008172`
+**name** | A short, human-readable, machine-read-friendly label for this UBERON, CL or CLO term| Required | string
+**description** | A human-readable description of this UBERON, CL or CLO term |  Optional | string
+**synonyms** | A list of synonyms for this term as identified by the UBERON, CL or CLO metadata | Optional | JSON array of strings | provide empty JSON array `[]` if value is null 
