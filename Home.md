@@ -1,3 +1,8 @@
+## ***DEPRECATION NOTICE***
+
+Please see the new [Documentation](https://cfde.cloud/data/documentation). The instructions below are for legacy purposes and are not updated.
+
+## Overview
 
 This wiki is a companion to the detailed [technical documentation](https://docs.nih-cfde.org/) for participating in the Common Fund Data Ecosystem Portal. 
 
