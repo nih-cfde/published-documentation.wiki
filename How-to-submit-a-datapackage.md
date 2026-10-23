@@ -1,3 +1,7 @@
+## ***DEPRECATION NOTICE***
+
+These steps were replaced. Please see [Submission System](https://cfde.cloud/data/submit). The instructions below are no longer applicable and are kept here for legacy purposes only.
+
 1. Install the `cfde-submit` tool in a virtual environment [as recommended](https://docs.nih-cfde.org/en/latest/cfde-submit/docs/install/).
 2. Your DCC needs to be registered in the portal and have the correct permissions set up to be able to submit datapackages. The [OnBoarded DCC ](https://app.nih-cfde.org/chaise/recordset/#registry/CFDE:dcc@sort(RID)) page in the portal lists all the registered DCCs. Contact the helpdesk: support@cfde.atlassian.net to register your DCC if not on the list.
 3. The `cfde-submit` requires the DCC's unique identifier for making submission. You can find your DCC's identifier in the [OnBoarded DCC page](https://app.nih-cfde.org/chaise/recordset/#registry/CFDE:dcc@sort(RID)). The tool will take `cfde_registry_dcc:dcc_name` or `dcc_name` where `dcc_name` is replaced by short form of your DCC's name. 
