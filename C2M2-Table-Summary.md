@@ -1,6 +1,6 @@
  Crosscut Metadata Model (C2M2) Common Vocabulary (CV) Tables
 
-**These files can be assembled mostly automatically, please see the [Submission Guide](https://info.cfde.cloud/documentation/C2M2#submission-guide) for instructions on assembling these files.**
+**These files can be assembled mostly automatically, please see the [Submission Guide](https://cfde.cloud/data/documentation/C2M2#submission-guide) for instructions on assembling these files.**
 
 - All table files listed in this summary will be bundled together, along with the [C2M2 datapackage JSON Schema file](https://github.com/nih-cfde/published-documentation/blob/stable/C2M2_schema/C2M2_datapackage.json) which defines them, to create a valid C2M2 datapackage for submission to CFDE
 - TSV files for any empty (unused) tables must still be submitted, with only the (tab-separated) column-header row filled in
