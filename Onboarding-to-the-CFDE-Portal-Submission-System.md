@@ -1,3 +1,7 @@
+## ***DEPRECATION NOTICE***
+
+This page is replaced by a new page, see the updated information at [CFDE Submission system](https://cfde.cloud/data/submit). The instructions below are for legacy purposes and are not updated.
+
 As a Common Fund Data Coordinating Center (DCC) you have 3 role options for your users of the submission system:
 - **Reviewer**: This is a read only account. Users can see submitted packages, but can’t do anything with them. You can have as many users in this role as you want.
 - **Submitter**: Can submit data packages, but can’t approve a package for inclusion in the public portal. You can have as many users in this role as you want.
