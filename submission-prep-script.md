@@ -1,6 +1,6 @@
 ## ***DEPRECATION NOTICE***
 
-This script was replaced by a new and improved CLI tool, see the updated [Submission Guide](https://info.cfde.cloud/documentation/C2M2#submission-guide) and the [new tool's documentation](https://github.com/MaayanLab/cfde-c2m2) for more information about the new tooling.
+This script was replaced by a new and improved CLI tool, see the updated [Submission Guide](https://cfde.cloud/data/documentation/C2M2#submission-guide) and the [new tool's documentation](https://github.com/MaayanLab/cfde-c2m2) for more information about the new tooling. The instructions below are for legacy purposes and are not updated.
 
 ## Overview
 
