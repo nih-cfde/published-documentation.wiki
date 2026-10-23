@@ -1,3 +1,9 @@
+## ***DEPRECATION NOTICE***
+
+These steps were replaced. Please see [Submission System](https://cfde.cloud/data/submit). The instructions below are no longer applicable and are kept here for legacy purposes only.
+
+## Overview
+
 Log In:
 1. Go to https://app.nih-cfde.org/ and click "Log In" (top right corner).
 2. Click on “For Submitters” tab at top of page and choose “List All Submissions". 
