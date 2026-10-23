@@ -1,3 +1,9 @@
+## ***DEPRECATION NOTICE***
+
+These steps were replaced. Please see [Submission System](https://cfde.cloud/data/submit). The instructions below are no longer applicable and are kept here for legacy purposes only.
+
+## Overview
+
 1. Go to https://app.nih-cfde.org/ and click "Log In" (top right corner).
 2. Click your name and "My Profile" (top right corner). 
    - Check that under "Groups" it says you're a Reviewer for your DCC.
