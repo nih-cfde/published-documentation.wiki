@@ -1,3 +1,7 @@
+## ***DEPRECATION NOTICE***
+
+Please see the new [Documentation](https://cfde.cloud/data/documentation). The instructions below are for legacy purposes and are not updated.
+
 # QuickStart: Participating in the CFDE Portal
 
 ## Joining the CFDE
