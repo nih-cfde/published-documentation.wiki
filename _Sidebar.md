@@ -1,7 +1,7 @@
 - [Home](.)
 - [Quickstart Guide](./Quickstart)
 - [Bug Reporting & Help](https://github.com/nih-cfde/published-documentation/discussions)
-- [Technical C2M2 documentation](https://cfde.cloud/data/documentation/C2M2)
+- [Technical C2M2 documentation](https://github.com/nih-cfde/c2m2/tree/master/draft-C2M2_specification)
 - [C2M2 submission prep script wiki](./submission-prep-script)
 - [Submission page](https://cfde.cloud/data/submit)
 
